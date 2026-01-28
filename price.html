@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pricing | Dashify</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg fixed-top bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+                <div class="logo-icon me-2">L</div> Dashify
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="price.html">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="aboutUs.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contactUs.html">Contact Us</a></li>
+                </ul>
+                <div class="d-flex gap-2">
+                    <a href="#" class="btn btn-outline-brand">Log In</a>
+                    <a href="#" class="btn btn-brand">Get Started <i class="fa-solid fa-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </nav>
+<section class="pricing-section">
+  <div class="container text-center">
+
+    <h2 class="pricing-title">
+      Transparent pricing for you <br> and your team
+    </h2>
+
+    <p class="pricing-subtitle">
+      Transparent pricing with clear, accessible rates. Everyone can focus
+      on what matters most – achieving your goals.
+    </p>
+
+    <!-- Toggle -->
+    <div class="pricing-toggle">
+      <span>Monthly</span>
+
+      <label class="switch">
+        <input type="checkbox" id="priceToggle">
+        <span class="slider"></span>
+      </label>
+
+      <span class="active">Yearly <small>-20%</small></span>
+    </div>
+
+    <!-- Pricing Cards -->
+    <div class="row justify-content-center g-4">
+
+      <!-- Basic -->
+      <div class="col-md-4">
+        <div class="price-card basic">
+          <h6>Basic</h6>
+          <h3>$26 <span>/mo</span></h3>
+
+          <ul>
+            <li>2 seats</li>
+            <li>Simple support</li>
+            <li>Simple onboarding features</li>
+          </ul>
+
+          <a class="btn btn-light w-100">Choose plan →</a>
+        </div>
+      </div>
+
+      <!-- Pro -->
+      <div class="col-md-4">
+        <div class="price-card pro">
+          <span class="badge">Popular</span>
+          <h6>Pro</h6>
+          <h3>$49 <span>/mo</span></h3>
+
+          <ul>
+            <li>5 seats</li>
+            <li>Expert support</li>
+            <li>Monthly payroll</li>
+            <li>Third party integrations</li>
+            <li>Advanced onboarding features</li>
+          </ul>
+
+          <a class="btn btn-primary w-100">Choose plan →</a>
+        </div>
+      </div>
+
+      <!-- Enterprise -->
+      <div class="col-md-4">
+        <div class="price-card enterprise">
+          <h6>Enterprise</h6>
+          <h3>$179 <span>/mo</span></h3>
+
+          <ul>
+            <li>Unlimited seats</li>
+            <li>Priority support</li>
+            <li>Monthly payroll</li>
+            <li>Third party integrations</li>
+            <li>Advanced onboarding features</li>
+            <li>Dedicated HR expert</li>
+            <li>Custom admin permissions</li>
+          </ul>
+
+          <a class="btn btn-light w-100">Choose plan →</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<script src="main.js"></script>
+</body>
+</html>
